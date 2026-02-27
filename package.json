@@ -1,0 +1,14 @@
+{
+  "name": "community-service-backend",
+  "version": "1.0.0",
+  "description": "Community Service Booking Backend (NodeJS + Express + MySQL) - Practical Paper 2 starter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}
